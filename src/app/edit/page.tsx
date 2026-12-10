@@ -15,6 +15,7 @@ const supabase = createClient(
 const positions = [
     "",
     "President",
+    "Vice President",
     "Music Director",
     "Assistant Music Director",
     "Treasurer",

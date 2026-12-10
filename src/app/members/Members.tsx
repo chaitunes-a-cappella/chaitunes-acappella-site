@@ -21,12 +21,13 @@ export default function Members({ fontClass1, fontClass2 }: Props) {
 
     const membersRanking = {
         'President': 1,
-        'Music Director': 2,
-        'Assistant Music Director': 3,
-        'Treasurer': 4,
-        'Social Chair/Secretary': 5,
-        'Social Chair': 6,
-        'Secretary': 7,
+        'Vice President': 2,
+        'Music Director': 3,
+        'Assistant Music Director': 4,
+        'Treasurer': 5,
+        'Social Chair/Secretary': 6,
+        'Social Chair': 7,
+        'Secretary': 8,
     };
 
     async function fetchMembers() {
